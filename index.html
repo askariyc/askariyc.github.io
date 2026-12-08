@@ -57,7 +57,7 @@
 
         /* Главный экран */
         .hero {
-            height: 80vh;
+            height: 70vh;
             display: flex;
             flex-direction: column;
             justify-content: center;
@@ -101,6 +101,7 @@
             background: #fff;
             color: #ff0055;
             box-shadow: 0 0 30px rgba(255, 0, 85, 0.9);
+            transform: scale(1.05);
         }
 
         /* Блок функций */
@@ -145,6 +146,68 @@
             font-size: 15px;
         }
 
+        /* Блок цен */
+        .pricing {
+            padding: 80px 50px;
+            text-align: center;
+            background: #050505;
+        }
+
+        .pricing h2 {
+            font-size: 36px;
+            margin-bottom: 50px;
+            color: #fff;
+        }
+
+        .pricing-grid {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .price-card {
+            background: #111;
+            border: 1px solid #333;
+            padding: 40px 30px;
+            border-radius: 10px;
+            width: 300px;
+            transition: all 0.3s;
+        }
+
+        .price-card:hover {
+            border-color: #ff0055;
+            box-shadow: 0 0 20px rgba(255, 0, 85, 0.3);
+        }
+
+        .price-card h3 {
+            color: #fff;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        .price-card .price {
+            font-size: 48px;
+            color: #ff0055;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .price-card ul {
+            list-style: none;
+            margin-bottom: 30px;
+            text-align: left;
+            color: #aaa;
+        }
+
+        .price-card ul li {
+            margin-bottom: 10px;
+        }
+
+        .price-card .btn {
+            width: 100%;
+        }
+
         /* Подвал */
         footer {
             background: #050505;
@@ -169,8 +232,8 @@
         <nav>
             <a href="#">Главная</a>
             <a href="#features">Функции</a>
-            <a href="#">Купить</a>
-            <a href="#">Telegram</a>
+            <a href="https://t.me/+55ffHalZZkgzZjcy">Купить</a>
+            <a href="https://t.me/+55ffHalZZkgzZjcy">Telegram</a>
         </nav>
     </header>
 
@@ -200,6 +263,43 @@
             <div class="card">
                 <h3>Antiban</h3>
                 <p>Обход античита. Безопасная работа на всех устройствах.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Цены -->
+    <section class="pricing" id="pricing">
+        <h2>Тарифы</h2>
+        <div class="pricing-grid">
+            <div class="price-card">
+                <h3>1 День</h3>
+                <div class="price">150 ₽</div>
+                <ul>
+                    <li>Аимбот</li>
+                    <li>ESP (Wallhack)</li>
+                    <li>Скины</li>
+                </ul>
+                <a href="https://t.me/+55ffHalZZkgzZjcy" class="btn">Купить</a>
+            </div>
+            <div class="price-card">
+                <h3>1 Месяц</h3>
+                <div class="price">600 ₽</div>
+                <ul>
+                    <li>Все функции</li>
+                    <li>Приоритетная поддержка</li>
+                    <li>Обновления бесплатно</li>
+                </ul>
+                <a href="https://t.me/+55ffHalZZkgzZjcy" class="btn">Купить</a>
+            </div>
+            <div class="price-card">
+                <h3>Навсегда</h3>
+                <div class="price">1500 ₽</div>
+                <ul>
+                    <li>Все функции навсегда</li>
+                    <li>VIP поддержка</li>
+                    <li>Доступ к новым функциям</li>
+                </ul>
+                <a href="https://t.me/+55ffHalZZkgzZjcy" class="btn">Купить</a>
             </div>
         </div>
     </section>
