@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShadowWare | Standoff 2</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0a0a0a;
+            color: #e0e0e0;
+            line-height: 1.6;
+        }
+
+        /* Навигация */
+        header {
+            background: #111;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #ff0055;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #fff;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .logo span {
+            color: #ff0055;
+        }
+
+        nav a {
+            color: #ccc;
+            text-decoration: none;
+            margin-left: 30px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #ff0055;
+        }
+
+        /* Главный экран */
+        .hero {
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: radial-gradient(circle at center, #1a1a1a 0%, #0a0a0a 100%);
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 60px;
+            color: #fff;
+            margin-bottom: 20px;
+            text-shadow: 0 0 20px rgba(255, 0, 85, 0.5);
+        }
+
+        .hero p {
+            font-size: 20px;
+            color: #aaa;
+            max-width: 600px;
+            margin-bottom: 40px;
+        }
+
+        .btn {
+            background: #ff0055;
+            color: #fff;
+            padding: 15px 40px;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-transform: uppercase;
+            transition: all 0.3s;
+            box-shadow: 0 0 15px rgba(255, 0, 85, 0.6);
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            background: #fff;
+            color: #ff0055;
+            box-shadow: 0 0 30px rgba(255, 0, 85, 0.9);
+        }
+
+        /* Блок функций */
+        .features {
+            padding: 80px 50px;
+            background: #0f0f0f;
+            text-align: center;
+        }
+
+        .features h2 {
+            font-size: 36px;
+            margin-bottom: 50px;
+            color: #fff;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1a1a1a;
+            padding: 30px;
+            border-radius: 10px;
+            border-top: 3px solid #ff0055;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card h3 {
+            color: #ff0055;
+            margin-bottom: 15px;
+            font-size: 22px;
+        }
+
+        .card p {
+            color: #888;
+            font-size: 15px;
+        }
+
+        /* Подвал */
+        footer {
+            background: #050505;
+            text-align: center;
+            padding: 30px;
+            color: #555;
+            font-size: 14px;
+            border-top: 1px solid #222;
+        }
+
+        footer a {
+            color: #ff0055;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Шапка -->
+    <header>
+        <div class="logo">Shadow<span>Ware</span></div>
+        <nav>
+            <a href="#">Главная</a>
+            <a href="#features">Функции</a>
+            <a href="#">Купить</a>
+            <a href="#">Telegram</a>
+        </nav>
+    </header>
+
+    <!-- Главный экран -->
+    <section class="hero">
+        <h1>ShadowWare</h1>
+        <p>Лучший чит для Standoff 2. Аимбот, ESP, Скины и многое другое. Работает без банов.</p>
+        <a href="#features" class="btn">Подключить</a>
+    </section>
+
+    <!-- Функции -->
+    <section class="features" id="features">
+        <h2>Наши Возможности</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Аимбот</h3>
+                <p>Идеальное наведение на голову. Настраиваемая плавность и FOV.</p>
+            </div>
+            <div class="card">
+                <h3>ESP (Wallhack)</h3>
+                <p>Видеть врагов сквозь стены. Отображение здоровья и дистанции.</p>
+            </div>
+            <div class="card">
+                <h3>Скины</h3>
+                <p>Разблокировка всех ножей и оружия. Выглядит как оригинал.</p>
+            </div>
+            <div class="card">
+                <h3>Antiban</h3>
+                <p>Обход античита. Безопасная работа на всех устройствах.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer>
+        <p>&copy; 2026 ShadowWare. Все права защищены. <br>
+        Связь: <a href="https://t.me/shadowware">Telegram</a></p>
+    </footer>
+
+</body>
+</html><
