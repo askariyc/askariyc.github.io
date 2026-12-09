@@ -162,16 +162,16 @@
         .pricing-grid {
             display: flex;
             justify-content: center;
-            gap: 30px;
+            gap: 20px;
             flex-wrap: wrap;
         }
 
         .price-card {
             background: #111;
             border: 1px solid #333;
-            padding: 40px 30px;
+            padding: 30px 20px;
             border-radius: 10px;
-            width: 300px;
+            width: 220px; /* Сделал чуть уже, чтобы 4 карточки влезли */
             transition: all 0.3s;
         }
 
@@ -182,30 +182,33 @@
 
         .price-card h3 {
             color: #fff;
-            font-size: 24px;
-            margin-bottom: 20px;
+            font-size: 20px;
+            margin-bottom: 15px;
         }
 
         .price-card .price {
-            font-size: 48px;
+            font-size: 36px;
             color: #ff0055;
             font-weight: bold;
-            margin-bottom: 20px;
+            margin-bottom: 15px;
         }
 
         .price-card ul {
             list-style: none;
-            margin-bottom: 30px;
+            margin-bottom: 20px;
             text-align: left;
             color: #aaa;
+            font-size: 14px;
         }
 
         .price-card ul li {
-            margin-bottom: 10px;
+            margin-bottom: 8px;
         }
 
         .price-card .btn {
             width: 100%;
+            padding: 10px 0;
+            font-size: 16px;
         }
 
         /* Подвал */
@@ -273,7 +276,7 @@
         <div class="pricing-grid">
             <div class="price-card">
                 <h3>1 День</h3>
-                <div class="price">150 ₽</div>
+                <div class="price">100 ₽</div>
                 <ul>
                     <li>Аимбот</li>
                     <li>ESP (Wallhack)</li>
@@ -282,8 +285,18 @@
                 <a href="https://t.me/HOMMORVTEAM" class="btn">Купить</a>
             </div>
             <div class="price-card">
+                <h3>1 Неделя</h3>
+                <div class="price">250 ₽</div>
+                <ul>
+                    <li>Все функции</li>
+                    <li>Поддержка</li>
+                    <li>Обновления</li>
+                </ul>
+                <a href="https://t.me/HOMMORVTEAM" class="btn">Купить</a>
+            </div>
+            <div class="price-card">
                 <h3>1 Месяц</h3>
-                <div class="price">600 ₽</div>
+                <div class="price">500 ₽</div>
                 <ul>
                     <li>Все функции</li>
                     <li>Приоритетная поддержка</li>
