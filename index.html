@@ -57,7 +57,7 @@
 
         /* Главный экран */
         .hero {
-            height: 70vh;
+            height: 60vh;
             display: flex;
             flex-direction: column;
             justify-content: center;
@@ -81,11 +81,71 @@
             margin-bottom: 40px;
         }
 
+        /* Блок цен (теперь первый) */
+        .pricing {
+            padding: 80px 20px;
+            text-align: center;
+            background: #050505;
+        }
+
+        .pricing h2 {
+            font-size: 36px;
+            margin-bottom: 50px;
+            color: #fff;
+        }
+
+        .pricing-grid {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .price-card {
+            background: #111;
+            border: 1px solid #333;
+            padding: 30px 20px;
+            border-radius: 10px;
+            width: 220px;
+            transition: all 0.3s;
+        }
+
+        .price-card:hover {
+            border-color: #ff0055;
+            box-shadow: 0 0 20px rgba(255, 0, 85, 0.3);
+            transform: translateY(-5px);
+        }
+
+        .price-card h3 {
+            color: #fff;
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+
+        .price-card .price {
+            font-size: 36px;
+            color: #ff0055;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .price-card ul {
+            list-style: none;
+            margin-bottom: 20px;
+            text-align: left;
+            color: #aaa;
+            font-size: 14px;
+        }
+
+        .price-card ul li {
+            margin-bottom: 8px;
+        }
+
         .btn {
             background: #ff0055;
             color: #fff;
-            padding: 15px 40px;
-            font-size: 18px;
+            padding: 12px 30px;
+            font-size: 16px;
             font-weight: bold;
             border: none;
             border-radius: 5px;
@@ -95,6 +155,7 @@
             box-shadow: 0 0 15px rgba(255, 0, 85, 0.6);
             text-decoration: none;
             display: inline-block;
+            width: 100%;
         }
 
         .btn:hover {
@@ -104,7 +165,7 @@
             transform: scale(1.05);
         }
 
-        /* Блок функций */
+        /* Блок функций (теперь второй) */
         .features {
             padding: 80px 50px;
             background: #0f0f0f;
@@ -146,76 +207,61 @@
             font-size: 15px;
         }
 
-        /* Блок цен */
-        .pricing {
-            padding: 80px 50px;
+        /* Блок О команде (теперь третий) */
+        .about {
+            padding: 60px 20px;
             text-align: center;
+            background: #080808;
+            border-top: 1px solid #222;
+        }
+
+        .about h2 {
+            font-size: 28px;
+            color: #fff;
+            margin-bottom: 15px;
+        }
+
+        .about p {
+            color: #aaa;
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        /* Кнопка Купить в самом низу */
+        .bottom-buy {
+            text-align: center;
+            padding: 40px 20px;
             background: #050505;
         }
 
-        .pricing h2 {
-            font-size: 36px;
-            margin-bottom: 50px;
+        .bottom-buy a {
+            background: #ff0055;
             color: #fff;
-        }
-
-        .pricing-grid {
-            display: flex;
-            justify-content: center;
-            gap: 20px;
-            flex-wrap: wrap;
-        }
-
-        .price-card {
-            background: #111;
-            border: 1px solid #333;
-            padding: 30px 20px;
-            border-radius: 10px;
-            width: 220px; /* Сделал чуть уже, чтобы 4 карточки влезли */
-            transition: all 0.3s;
-        }
-
-        .price-card:hover {
-            border-color: #ff0055;
-            box-shadow: 0 0 20px rgba(255, 0, 85, 0.3);
-        }
-
-        .price-card h3 {
-            color: #fff;
+            padding: 15px 60px;
             font-size: 20px;
-            margin-bottom: 15px;
-        }
-
-        .price-card .price {
-            font-size: 36px;
-            color: #ff0055;
             font-weight: bold;
-            margin-bottom: 15px;
+            border-radius: 5px;
+            text-decoration: none;
+            text-transform: uppercase;
+            box-shadow: 0 0 20px rgba(255, 0, 85, 0.8);
+            transition: 0.3s;
+            display: inline-block;
         }
 
-        .price-card ul {
-            list-style: none;
-            margin-bottom: 20px;
-            text-align: left;
-            color: #aaa;
-            font-size: 14px;
-        }
-
-        .price-card ul li {
-            margin-bottom: 8px;
-        }
-
-        .price-card .btn {
-            width: 100%;
-            padding: 10px 0;
-            font-size: 16px;
+        .bottom-buy a:hover {
+            background: #fff;
+            color: #ff0055;
+            box-shadow: 0 0 40px rgba(255, 0, 85, 1);
+            transform: scale(1.05);
         }
 
         /* Подвал */
         footer {
             background: #050505;
             text-align: center;
-            padding: 30px;
+            padding: 20px;
             color: #555;
             font-size: 14px;
             border-top: 1px solid #222;
@@ -234,8 +280,8 @@
         <div class="logo">Shadow<span>Ware</span></div>
         <nav>
             <a href="#">Главная</a>
+            <a href="#pricing">Тарифы</a>
             <a href="#features">Функции</a>
-            <a href="https://t.me/HOMMORVTEAM">Купить</a>
             <a href="https://t.me/HOMMORVTEAM">Telegram</a>
         </nav>
     </header>
@@ -244,33 +290,9 @@
     <section class="hero">
         <h1>ShadowWare</h1>
         <p>Лучший чит для Standoff 2. Аимбот, ESP, Скины и многое другое. Работает без банов.</p>
-        <a href="https://t.me/HOMMORVTEAM" class="btn">Подключить</a>
     </section>
 
-    <!-- Функции -->
-    <section class="features" id="features">
-        <h2>Наши Возможности</h2>
-        <div class="grid">
-            <div class="card">
-                <h3>Аимбот</h3>
-                <p>Идеальное наведение на голову. Настраиваемая плавность и FOV.</p>
-            </div>
-            <div class="card">
-                <h3>ESP (Wallhack)</h3>
-                <p>Видеть врагов сквозь стены. Отображение здоровья и дистанции.</p>
-            </div>
-            <div class="card">
-                <h3>Скины</h3>
-                <p>Разблокировка всех ножей и оружия. Выглядит как оригинал.</p>
-            </div>
-            <div class="card">
-                <h3>Antiban</h3>
-                <p>Обход античита. Безопасная работа на всех устройствах.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Цены -->
+    <!-- Цены (Первый блок) -->
     <section class="pricing" id="pricing">
         <h2>Тарифы</h2>
         <div class="pricing-grid">
@@ -317,6 +339,40 @@
         </div>
     </section>
 
+    <!-- Функции (Второй блок) -->
+    <section class="features" id="features">
+        <h2>Характеристики софта</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Аимбот</h3>
+                <p>Идеальное наведение на голову. Настраиваемая плавность и FOV.</p>
+            </div>
+            <div class="card">
+                <h3>ESP (Wallhack)</h3>
+                <p>Видеть врагов сквозь стены. Отображение здоровья и дистанции.</p>
+            </div>
+            <div class="card">
+                <h3>Скины</h3>
+                <p>Разблокировка всех ножей и оружия. Выглядит как оригинал.</p>
+            </div>
+            <div class="card">
+                <h3>Antiban</h3>
+                <p>Обход античита. Безопасная работа на всех устройствах.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- О команде (Третий блок) -->
+    <section class="about">
+        <h2>О команде</h2>
+        <p>Над проектом ShadowWare работает команда из 3-х человек. Мы ебашим над его разработкой уже больше года, постоянно обновляем обход античита и добавляем новые функции. Наша цель — сделать лучший чит на рынке.</p>
+    </section>
+
+    <!-- Кнопка Купить в самом низу -->
+    <section class="bottom-buy">
+        <a href="https://t.me/HOMMORVTEAM">Купить сейчас</a>
+    </section>
+
     <!-- Подвал -->
     <footer>
         <p>&copy; 2026 ShadowWare. Все права защищены. <br>
@@ -324,4 +380,4 @@
     </footer>
 
 </body>
-</html>
+    </html>
