@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShadowWare | BAPG</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; transition: background 0.3s, color 0.3s; }
+        body { background: #050505; color: #fff; text-align: center; }
+        body.light-theme { background: #e0e0e0; color: #111; }
+        body.light-theme header { background: rgba(240,240,240,0.95); }
+        body.light-theme nav a { color: #333; }
+        body.light-theme .price-card { background: #fff; color: #111; border-color: #ccc; }
+        body.light-theme h1 { color: #00ff87; text-shadow: none; }
+        body.light-theme ul li { color: #333; }
+        header { display: flex; justify-content: space-between; padding: 20px 50px; background: rgba(10,10,10,0.9); border-bottom: 2px solid #00ff87; transition: 0.3s; }
+        .logo { font-size: 28px; font-weight: 800; text-transform: uppercase; }
+        .logo span { background: linear-gradient(90deg, #ff0055, #0055ff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        nav { display: flex; align-items: center; }
+        nav a { color: #ccc; text-decoration: none; margin-left: 20px; font-weight: 500; }
+        nav a:hover { color: #00ff87; }
+        .theme-btn { background: transparent; border: none; cursor: pointer; margin-left: 20px; display: flex; align-items: center; justify-content: center; padding: 5px; }
+        .theme-btn svg { width: 24px; height: 24px; fill: #00ff87; transition: fill 0.3s; }
+        body.light-theme .theme-btn svg { fill: #0055ff; }
+        .container { padding: 60px 20px; }
+        h1 { font-size: 48px; margin-bottom: 40px; color: #00ff87; text-shadow: 0 0 20px rgba(0,255,135,0.5); }
+        .pricing-grid { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+        .price-card { background: rgba(20,20,20,0.8); border: 2px solid transparent; padding: 30px; border-radius: 15px; width: 220px; animation: constantGlowGreen 3s infinite alternate; }
+        @keyframes constantGlowGreen { 0% { box-shadow: 0 0 10px rgba(0,255,135,0.4); border-color: rgba(0,255,135,
